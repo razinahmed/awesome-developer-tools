@@ -184,6 +184,7 @@ Track performance, errors, and user behavior in production.
 | **[Vercel Analytics](https://vercel.com/analytics)** | Web Analytics | ✅ | Privacy-friendly, real-time web analytics built for Next.js. |
 | **[Grafana](https://grafana.com/)** | Observability | ✅ | Open source dashboards for metrics, logs, and traces from any data source. |
 | **[BetterStack](https://betterstack.com/)** | Uptime & Logs | ✅ | Uptime monitoring, incident management, and log aggregation. |
+| **[TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring)** | Uptime & Status Pages | ✅ | Monitors website and API availability and shares incident updates on public or access-controlled status pages. |
 
 ---
 
