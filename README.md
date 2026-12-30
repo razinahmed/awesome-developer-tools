@@ -184,6 +184,7 @@ Track performance, errors, and user behavior in production.
 | **[Vercel Analytics](https://vercel.com/analytics)** | Web Analytics | ✅ | Privacy-friendly, real-time web analytics built for Next.js. |
 | **[Grafana](https://grafana.com/)** | Observability | ✅ | Open source dashboards for metrics, logs, and traces from any data source. |
 | **[BetterStack](https://betterstack.com/)** | Uptime & Logs | ✅ | Uptime monitoring, incident management, and log aggregation. |
+| **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** | AI Response Measurement | ✅ | Inspect the signals reported for a model response through MCP, with a free local simulation and a separate hosted measurement service. |
 
 ---
 
